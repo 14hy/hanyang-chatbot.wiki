@@ -17,3 +17,5 @@
 | Merged           | :twisted_rightwards_arrows: `:twisted_rightwards_arrows:` |
 | Trash Code    | :hankey: `:hankey:`                           |
 | Other                      | [Be creative](http://www.emoji-cheat-sheet.com/)  |
+
+
